@@ -1,0 +1,54 @@
+# Compiled Python files
+__pycache__/
+*.py[cod]
+
+# Distribution / packaging
+build/
+dist/
+.eggs/
+*.egg-info/
+
+# Virtual environment
+venv/
+
+# Environments
+.env
+.venv
+env/
+
+# Testing
+.pytest_cache/
+.coverage
+
+# Logs
+logs/
+
+# Temporary files
+*.log
+*.pot
+*.swp
+.DS_Store
+
+# OS-specific files
+Thumbs.db
+ehthumbs.db
+
+# Editor backups
+*~
+
+# IDE-specific files
+.idea/
+.vscode/
+
+# Robot Framework
+log*.html
+output*.xml
+report*.html
+*.png
+!cms/resources/asset/*.png
+*.jpeg
+*.pdf
+*.xml
+playwright-log.txt
+
+*pabot*
